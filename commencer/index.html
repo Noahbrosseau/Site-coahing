@@ -125,7 +125,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5
 <script>
 (function(){
 var form=document.querySelector('form.app'),chips=form.querySelector('.chips');
-var W3F_KEY='';
+var W3F_KEY='3fe9aaa0-3024-4cdc-8159-da42ca714117';
 form.addEventListener('submit',function(e){
   if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();chips.classList.add('err');chips.scrollIntoView({block:'center'});return;}
   try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.email.value);}catch(_){}
