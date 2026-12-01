@@ -79,15 +79,18 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5
       <p class="t">Remplis ce formulaire, puis choisis ta plage horaire pour un appel découverte gratuit de 20 minutes. Aucun paiement avant notre appel.</p>
     </div>
   </div>
-  <form class="app" name="candidature" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="candidature">
-      <p class="hidden"><label>Ne pas remplir : <input name="bot-field"></label></p>
+  <form class="app" method="POST" action="https://formsubmit.co/brosseaunoah@gmail.com">
+      <input type="hidden" name="_subject" value="Nouvelle demande de coaching">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="next" value="https://noahbrosseau-coaching.netlify.app/merci/">
+      <p class="hidden"><label>Ne pas remplir : <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <div class="row">
         <label class="f"><span>Prénom <i>*</i></span><input type="text" name="prenom" autocomplete="given-name" required></label>
         <label class="f"><span>Nom <i>*</i></span><input type="text" name="nom" autocomplete="family-name" required></label>
       </div>
       <div class="row">
-        <label class="f"><span>Courriel <i>*</i></span><input type="email" name="courriel" autocomplete="email" required></label>
+        <label class="f"><span>Courriel <i>*</i></span><input type="email" name="email" autocomplete="email" required></label>
         <label class="f"><span>Téléphone</span><input type="tel" name="telephone" autocomplete="tel" placeholder="819 555-0123"></label>
       </div>
       <label class="f"><span>Ville ou pays <i>*</i></span><input type="text" name="ville" placeholder="Sherbrooke, Montréal, Paris…" required></label>
@@ -125,9 +128,10 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5
 <script>
 (function(){
 var form=document.querySelector('form.app'),chips=form.querySelector('.chips');
+document.getElementById('next').value=location.origin+'/merci/';
 form.addEventListener('submit',function(e){
   if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();chips.classList.add('err');chips.scrollIntoView({block:'center'});return;}
-  try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.courriel.value);}catch(_){}
+  try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.email.value);}catch(_){}
 });
 chips.addEventListener('change',function(){chips.classList.remove('err');});
 })();
