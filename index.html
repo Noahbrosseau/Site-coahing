@@ -3,887 +3,287 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noah Brosseau — Coaching triathlon</title>
-<meta name="description" content="Coaching triathlon en ligne, bâti par un kinésiologue triathlète. Plans flexibles, suivi 1 à 1, réponse en 24 h, où que tu sois.">
-<meta property="og:title" content="Noah Brosseau — Coaching triathlon">
-<meta property="og:description" content="Nager. Rouler. Courir. Avec intention. Coaching triathlon fondé sur la kinésiologie.">
+<title>Noah Brosseau — Coaching en sports d'endurance</title>
+<meta name="description" content="Accompagnement 1 à 1 en course, vélo et triathlon, bâti sur la kinésiologie. 100 % en ligne. À partir de 150 $/mois.">
+<meta property="og:title" content="Noah Brosseau — Coaching en sports d'endurance">
+<meta property="og:description" content="Courir. Rouler. Nager. Avec intention. Accompagnement 1 à 1, à partir de 150 $/mois.">
+<meta property="og:image" content="/media/hero-l.jpg">
 <meta name="theme-color" content="#161513">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23161513%22/%3E%3Ctext x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2234%22 fill=%22%23F4ECDC%22%3EN%3Ctspan fill=%22%23E2C275%22%3Eb%3C/tspan%3E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Heure dorée — charbon domine, crème se lit, beurre se clique, or se remarque */
 :root{
   --ink:#161513; --ink2:#201E1B; --line:#2E2B26; --line2:#433E35;
   --cream:#F4ECDC; --muted:#B5AC98; --dim:#857C6A;
-  --butter:#F3DFA2; --gold:#E2C275; --bronze:#5B5340; --ember:#C8763A;
-  --serif:'Fraunces', Georgia, 'Times New Roman', serif;
+  --butter:#F3DFA2; --gold:#E2C275; --ember:#C8763A;
+  --serif:'Fraunces', Georgia, serif;
   --sans:'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: dark;
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--cream)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:24px}
-.page{background:var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:24px}
 .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;letter-spacing:-.01em}
-h2{font-size:clamp(40px,5.4vw,80px);line-height:1}
-h3{font-weight:400;font-size:28px;line-height:1.1}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(40px,5.6vw,76px);line-height:1}
 em{font-style:italic;color:var(--gold)}
 p{margin:0}
-.lead{font-size:19px;color:#D9D0BC;max-width:560px}
 .muted{color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s ease, background .15s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-1px)}
 .btn-primary{background:var(--butter);color:var(--ink)}
 .btn-primary:hover{background:#F7E7B8}
 .btn-ghost{border-color:var(--line2);color:var(--cream)}
 .btn-ghost:hover{border-color:var(--cream)}
-section{scroll-margin-top:24px}
 
 /* nav */
-.nav{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center;padding-block:28px}
-.brand{font-family:var(--serif);font-size:20px;letter-spacing:.32em;text-decoration:none}
-.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.nav-links a{text-decoration:none;color:var(--muted)}
-.nav-links a:hover{color:var(--cream)}
-.nav-links .nav-cta{color:var(--ink);background:var(--butter);padding:10px 18px;border-radius:999px}
-.nav-links .nav-cta:hover{color:var(--ink)}
+.nav-bar{position:fixed;inset:0 0 auto 0;z-index:50;border-bottom:1px solid transparent;transition:background .3s ease,border-color .3s ease}
+.nav-bar.solid{background:rgba(22,21,19,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.brand{font-family:var(--serif);font-size:18px;letter-spacing:.3em;text-decoration:none;white-space:nowrap}
+.nav .btn{min-height:42px;padding:0 20px;font-size:12px}
 
 /* hero */
-.hero{padding-block:72px 64px;display:flex;flex-direction:column;gap:40px}
-.hero h1{font-size:clamp(60px,10vw,156px);line-height:.93;letter-spacing:-.025em}
-.hero-row{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--line2);margin-top:8px}
-.proof div{padding:22px 20px 0 0}
-.proof b{display:block;font-family:var(--serif);font-weight:400;font-size:21px}
-.proof span{font-size:13px;color:var(--dim)}
-
-/* distances */
-.dist{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-block:1px solid var(--line2);margin-top:56px}
-.dist div{padding:36px 24px 36px 0}
-.dist div + div{border-left:1px solid var(--line);padding-left:24px}
-.dist small{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
-.dist strong{font-family:var(--serif);font-weight:300;font-size:clamp(52px,6vw,96px);line-height:1}
-.dist strong span{font-size:.38em;color:var(--muted)}
-.dist-cap{padding-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
-
-/* manifesto */
-.manifesto{padding-block:150px 110px}
-.manifesto p{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4.2vw,58px);line-height:1.16;max-width:1060px}
-
-/* method */
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin-top:56px}
-.pillars article{background:var(--ink);padding:44px 28px 44px 0;display:flex;flex-direction:column;gap:16px}
-.pillars article + article{padding-left:28px}
-.pillars .n{font-family:var(--serif);color:var(--gold);font-size:15px}
-.week-head{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;align-items:flex-end;margin-top:110px}
-.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:36px}
-.day{background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:16px 14px;display:flex;flex-direction:column;gap:10px;min-height:190px;min-width:0}
-.day .d{font-size:11px;letter-spacing:.2em;color:var(--dim)}
-.day .s{font-family:var(--serif);font-size:19px;line-height:1.15}
-.day .m{font-size:13px;color:var(--muted)}
-.day .bar{margin-top:auto;height:4px;border-radius:2px;background:var(--line2);overflow:hidden}
-.day .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--ember))}
-.day.choice{border-color:var(--gold)}
-.day.choice .or{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.day.rest{background:transparent}
-.legend{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px;color:var(--dim)}
-
-/* for who */
-.fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;padding-block:140px 0}
-.fit article{border:1px solid var(--line2);border-radius:6px;padding:36px 30px;display:flex;flex-direction:column;gap:18px}
-.fit article.yes{background:linear-gradient(165deg,var(--ink2) 0%,#2B2620 60%,#3E372B 100%);border-color:#5B5340}
-.fit ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
-.fit li{display:flex;gap:12px}
-.fit li::before{content:"";flex:0 0 6px;height:6px;margin-top:11px;border-radius:50%;background:var(--gold)}
-.fit .no li::before{background:var(--dim)}
-.fit .no li{color:var(--muted)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#161513}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(22,21,19,.35) 0%,rgba(22,21,19,.25) 35%,rgba(22,21,19,.85) 80%,#161513 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:140px 72px;display:flex;flex-direction:column;gap:28px}
+.hero h1{font-size:clamp(56px,9.5vw,140px);line-height:.94;letter-spacing:-.025em}
+.hero h1 span{display:block}
+.hero-row{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:flex-end;justify-content:space-between}
+.lead{font-size:19px;color:#E4DBC7;max-width:540px}
+.price{font-family:var(--serif);font-size:22px;color:var(--cream)}
+.price b{font-weight:400;color:var(--butter)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 
 /* coach */
-.coach{padding-block:140px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
-.mono{flex:1 1 380px;max-width:520px;aspect-ratio:4/5;border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(120px,16vw,210px);letter-spacing:-.04em;background:radial-gradient(420px 320px at 50% 100%, rgba(200,118,58,.22), rgba(22,21,19,0) 70%)}
-.mono span{color:var(--gold)}
-.coach-text{flex:1 1 420px;display:flex;flex-direction:column;gap:24px;min-width:0}
-.facts{display:flex;flex-wrap:wrap;gap:28px 44px;padding-top:20px;border-top:1px solid var(--line)}
-.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:21px}
+.coach{padding-block:130px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.coach figure{margin:0;flex:1 1 360px;max-width:480px;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+.coach img{width:100%;height:100%;object-fit:cover;display:block}
+.coach-text{flex:1 1 420px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.facts{display:flex;flex-wrap:wrap;gap:24px 44px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:20px}
 .facts span{font-size:13px;color:var(--dim)}
 
-/* offers */
-.offers{background:var(--cream);color:var(--ink)}
-.offers .wrap{padding-block:130px;display:flex;flex-direction:column;gap:56px}
-.offers-head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end}
-.offers-head p{max-width:420px;color:#5C5446}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.card{border:1px solid #D6CDB8;border-radius:6px;padding:34px 26px;display:flex;flex-direction:column;gap:20px}
-.card .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5C5446}
-.card h3{font-size:29px}
-.price{font-family:var(--serif);font-size:42px;line-height:1}
-.price small{font:400 15px var(--sans);color:#5C5446}
-.card p{font-size:15px;color:#5C5446}
-.card ul{margin:0;padding:18px 0 0;list-style:none;border-top:1px solid #D6CDB8;display:flex;flex-direction:column;gap:8px;font-size:14px}
-.card ul li::before{content:"— "}
-.card .pick{margin-top:auto;font-size:14px;font-weight:600;color:var(--ink);text-underline-offset:4px}
-.card.feat{background:linear-gradient(165deg,#161513 0%,#2B2620 50%,#5B5340 100%);color:var(--cream);border-color:transparent}
-.card.feat .tag{color:var(--gold)}
-.card.feat p,.card.feat .price small{color:var(--muted)}
-.card.feat ul{border-color:var(--line2)}
-.card.feat .btn{margin-top:auto}
-.terms{display:flex;flex-wrap:wrap;gap:12px 44px;font-size:14px;color:#5C5446;border-top:1px solid #D6CDB8;padding-top:22px}
-.terms b{color:var(--ink)}
-
-/* process */
-.process{background:linear-gradient(180deg,#161513 0%,#3E372B 22%,#5B5340 100%)}
-.process .wrap{padding-block:150px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:36px;margin-top:64px}
-.steps article{border-top:1px solid var(--cream);padding-top:22px;display:flex;flex-direction:column;gap:12px}
+/* steps */
+.how{background:var(--cream);color:var(--ink)}
+.how .wrap{padding-block:120px}
+.how .eyebrow{color:#8C6A2A}
+.how em{color:#8C6A2A}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px;margin-top:56px}
+.steps article{border-top:1px solid var(--ink);padding-top:22px;display:flex;flex-direction:column;gap:10px}
 .steps .n{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1}
-.steps b{font-weight:600}
-.steps p{font-size:15px;color:#ECE3CF}
-.steps .when{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--butter)}
+.steps .when{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8C6A2A}
+.steps b{font-weight:600;font-size:18px}
+.steps p{font-size:15px;color:#5C5446}
 
-/* faq */
-.faq .wrap{padding-block:140px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px 80px;align-items:start}
-.faq-list{border-top:1px solid var(--line2)}
-details{border-bottom:1px solid var(--line2)}
-summary{list-style:none;cursor:pointer;padding:24px 40px 24px 0;position:relative;font-family:var(--serif);font-size:22px;line-height:1.25}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:20px;font-family:var(--sans);font-size:26px;color:var(--gold);transition:transform .2s ease}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 26px;color:var(--muted);max-width:620px}
-
-/* apply */
-.apply{background:radial-gradient(900px 520px at 15% 100%, rgba(200,118,58,.28) 0%, rgba(91,83,64,.18) 45%, rgba(22,21,19,0) 75%), linear-gradient(180deg,#161513 0%,#1D1B18 100%);border-top:1px solid var(--line)}
-.apply .wrap{padding-block:140px;display:flex;flex-wrap:wrap;gap:56px 72px;align-items:flex-start}
-.apply-intro{flex:1 1 360px;display:flex;flex-direction:column;gap:26px;min-width:0}
-.apply-intro h2{font-size:clamp(46px,6.4vw,96px);line-height:.94}
-.promise{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+/* form */
+.apply{position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.apply video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+.apply::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(22,21,19,.9),rgba(22,21,19,.6))}
+.apply .wrap{position:relative;z-index:1;padding-block:130px;display:flex;flex-wrap:wrap;gap:56px 72px;align-items:flex-start}
+.apply-intro{flex:1 1 340px;display:flex;flex-direction:column;gap:24px;min-width:0}
+.promise{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .promise li{display:flex;gap:14px;align-items:baseline}
 .promise li span{font-family:var(--serif);color:var(--gold);font-size:15px;min-width:22px}
-.alt{font-size:15px;color:var(--muted)}
-.alt a{color:var(--butter);text-underline-offset:4px}
-form.app{flex:1 1 520px;min-width:0;background:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:36px 30px;display:flex;flex-direction:column;gap:22px}
+form.app{flex:1 1 520px;min-width:0;background:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:34px 28px;display:flex;flex-direction:column;gap:20px}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 .f{display:flex;flex-direction:column;gap:8px;min-width:0}
 .f > span,.f > legend{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0}
-.f > span i,.f > legend i{font-style:normal;color:var(--gold)}
+.f i{font-style:normal;color:var(--gold)}
 fieldset.f{border:0;margin:0;padding:0}
 input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:400 16px var(--sans);color:var(--ink);background:#EFE6D3;border:1px solid transparent;border-radius:10px;padding:14px 16px;min-height:50px}
-textarea{resize:vertical;min-height:96px}
+textarea{resize:vertical;min-height:92px}
 input::placeholder,textarea::placeholder{color:#8C836F}
 select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#161513 50%),linear-gradient(135deg,#161513 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid var(--line2);border-radius:999px;font-size:14px;letter-spacing:.06em;color:var(--cream)}
+.chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid var(--line2);border-radius:999px;font-size:14px;letter-spacing:.04em}
 .chip input:checked + span{background:var(--butter);border-color:var(--butter);color:var(--ink)}
 .chip input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+.chips.err{outline:2px solid var(--gold);outline-offset:6px;border-radius:8px}
 .form-foot{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
-.form-foot small{color:var(--dim);font-size:13px;max-width:300px}
+.form-foot small{color:var(--dim);font-size:13px;max-width:280px}
 .hidden{position:absolute;left:-9999px}
 
 /* footer */
 footer{border-top:1px solid var(--line)}
-footer .wrap{padding-block:40px;display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:center;font-size:14px;color:var(--dim)}
-footer nav{display:flex;flex-wrap:wrap;gap:24px}
+footer .wrap{padding-block:36px;display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:center;font-size:14px;color:var(--dim)}
+footer nav{display:flex;flex-wrap:wrap;gap:22px}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--cream)}
-.sel{user-select:all;color:var(--muted)}
+.disclaimer{flex-basis:100%;font-size:12px;max-width:720px}
 
-@media (max-width:860px){
-  .week{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .day{min-height:150px}
-  .dist div + div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
-  .pillars article + article{padding-left:0}
-}
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
 @media (max-width:520px){
-  .week{grid-template-columns:1fr}
-  .hero{padding-block:40px 48px}
-  form.app{padding:28px 18px}
+  .brand{font-size:14px;letter-spacing:.2em}
+  .hero .wrap{padding-block:120px 48px}
+  form.app{padding:26px 18px}
 }
-
-/* ===== v2 : interactions ===== */
-.nav-bar{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s ease, backdrop-filter .3s ease, border-color .3s ease;border-bottom:1px solid transparent}
-.nav-bar.solid{background:rgba(22,21,19,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-.nav-bar .nav{padding-block:20px}
-.hero3d{position:relative;min-height:min(900px,100svh);overflow:hidden;display:flex;align-items:flex-start;
-  background:radial-gradient(520px 260px at 72% 58%, rgba(243,180,110,.55) 0%, rgba(200,118,58,.28) 40%, rgba(200,118,58,0) 72%),
-             linear-gradient(180deg,#161513 0%,#1C1915 40%,#33261A 66%,#4E3420 82%,#2A2018 100%)}
-#terrain{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero3d::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(22,21,19,.82) 0%,rgba(22,21,19,.45) 42%,rgba(22,21,19,0) 70%)}
-.hero3d::after{content:"";position:absolute;inset:auto 0 0 0;height:220px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(22,21,19,0),#161513)}
-.hero3d .wrap{position:relative;z-index:2;width:100%}
-.hero{padding-block:112px 64px;gap:32px}
-.hl > span{display:block;overflow:hidden;padding:.04em 0 .2em;margin:-.04em 0 -.2em}
-.hl > span > span{display:inline-block}
-.legend3d{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.legend3d i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:8px;vertical-align:middle}
-.scroll-hint{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
-.scroll-hint span{width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:drip 2.2s ease-in-out infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:22px;margin-top:0}
-.marquee .track{display:flex;width:max-content;gap:48px;animation:marq 38s linear infinite;font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,44px);white-space:nowrap}
-.marquee .track span:nth-child(even){font-style:italic;color:var(--gold)}
-@keyframes marq{to{transform:translateX(-50%)}}
-.week button.day{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .2s ease, transform .2s ease, background .2s ease}
-.week button.day:hover{transform:translateY(-3px);border-color:var(--line2)}
-.week button.day[aria-pressed="true"]{border-color:var(--butter);background:#26231E}
-.week button.day.choice[aria-pressed="false"]{border-color:var(--gold)}
-.detail{margin-top:14px;border:1px solid var(--line2);border-radius:8px;padding:26px 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 40px;align-items:start;background:linear-gradient(120deg,var(--ink2),#26221C)}
-.detail h4{margin:0;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1}
-.detail .meta{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.detail p{color:#D9D0BC}
-.detail .why{color:var(--muted);font-size:15px}
-.seg{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:4px;gap:4px}
-.seg button{font:600 13px var(--sans);letter-spacing:.06em;color:var(--muted);background:none;border:0;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
-.seg button[aria-pressed="true"]{background:var(--butter);color:var(--ink)}
-.card{position:relative;transform-style:preserve-3d;transition:transform .25s ease, box-shadow .25s ease;will-change:transform}
-.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(260px 200px at var(--mx,50%) var(--my,50%),rgba(243,223,162,.35),rgba(243,223,162,0) 70%)}
-.card:hover::before{opacity:1}
-.card:hover{box-shadow:0 24px 60px -24px rgba(22,21,19,.45)}
-.card > *{position:relative}
-.steps-wrap{position:relative;margin-top:64px}
-.steps-line{position:absolute;left:0;right:0;top:0;height:2px;background:var(--butter);transform:scaleX(0);transform-origin:left}
-.steps-wrap .steps{margin-top:0}
-.magnet{will-change:transform}
-@media (prefers-reduced-motion: reduce){
-  .marquee .track,.scroll-hint span{animation:none}
-  .steps-line{transform:none}
-}
-@media (max-width:760px){
-  .hero3d::before{background:linear-gradient(180deg,rgba(22,21,19,.35) 0%,rgba(22,21,19,.65) 60%,rgba(22,21,19,.85) 100%)}
-  .hero{padding-block:96px 40px}
-}
-
-@media (max-width:760px){
-  .nav-links a:not(.nav-cta){display:none}
-  .nav-bar .nav{padding-block:14px;flex-wrap:nowrap}
-  .brand{font-size:15px;letter-spacing:.24em}
-}
-.seg{align-self:flex-start}
-@media (max-width:520px){
-  .week{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}
-  .week::-webkit-scrollbar{display:none}
-  .week .day{flex:0 0 46%;scroll-snap-align:start;min-height:170px}
-}
-
-/* ===== v3 : plan-séquence ===== */
-.vig,.grain,.cut{position:absolute;inset:0;pointer-events:none;z-index:1}
-.vig{background:radial-gradient(120% 90% at 60% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.5) 100%)}
-.grain{opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
-@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
-.cut{background:#161513;opacity:0;transition:opacity .9s ease}
-.cut.on{opacity:1}
-.hl .w{transition:opacity .9s ease}
-.hero3d.playing .hl .w:not(.on){opacity:.26}
-.hud{display:flex;flex-wrap:wrap;gap:14px 22px}
-.hud-item{display:flex;flex-direction:column;gap:8px;min-width:96px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);transition:color .6s ease}
-.hud-item.on{color:var(--cream)}
-.hud-item i{display:block;height:2px;background:rgba(244,236,220,.16);overflow:hidden}
-.hud-item b{display:block;height:100%;width:0;background:var(--gold)}
-@media (prefers-reduced-motion: reduce){.grain{animation:none}}
-
-/* ===== v5 : vraies images ===== */
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#161513}
-.band{position:relative;min-height:min(720px,90svh);display:flex;align-items:center;overflow:hidden;margin-top:110px}
-.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
-.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,21,19,.85) 0%,rgba(22,21,19,.5) 50%,rgba(22,21,19,.1) 100%)}
-.band .wrap{position:relative;z-index:1;width:100%}
-.band p{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4.2vw,58px);line-height:1.16;max-width:600px}
-.m-head{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-end;justify-content:space-between}
-.m-photo{margin:0;flex:0 1 380px;max-width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
-.m-photo img,.coach-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.coach-photo{margin:0;flex:1 1 380px;max-width:520px;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
-.apply{position:relative;overflow:hidden}
-.apply-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
-.apply::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(22,21,19,.82),rgba(22,21,19,.55))}
-.apply .wrap{position:relative;z-index:1}
-@media (max-width:760px){.band::before{background:linear-gradient(180deg,rgba(22,21,19,.1) 0%,rgba(22,21,19,.55) 45%,rgba(22,21,19,.92) 100%)}.band{align-items:flex-end;padding-bottom:56px}.band img{object-position:66% 30%}}
-
-/* ===== v6 ===== */
-.quote{padding-block:110px 40px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
-.q-line{width:1px;height:56px;background:linear-gradient(transparent,var(--gold))}
-.quote p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(26px,3vw,40px);color:var(--cream);margin:0}
-.dist-wrap{margin-top:90px}
-.stages{display:inline-flex;flex-wrap:wrap;gap:4px;border:1px solid var(--line2);border-radius:999px;padding:4px}
-.stages button{font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:none;border:0;border-radius:999px;padding:10px 18px;min-height:42px;cursor:pointer;transition:background .3s ease,color .3s ease}
-.stages button[aria-pressed="true"]{background:var(--butter);color:var(--ink)}
-.dist{margin-top:28px}
-.dv{font-weight:300;font-variant-numeric:tabular-nums}
-.dist-cap span{color:var(--gold)}
-.band::before{background:linear-gradient(90deg,rgba(22,21,19,.94) 0%,rgba(22,21,19,.82) 38%,rgba(22,21,19,.35) 70%,rgba(22,21,19,.1) 100%)!important}
-.band p{text-shadow:0 2px 28px rgba(0,0,0,.55)}
-@media (max-width:760px){.band::before{background:linear-gradient(180deg,rgba(22,21,19,.15) 0%,rgba(22,21,19,.7) 42%,rgba(22,21,19,.95) 100%)!important}}
-.band::before{z-index:1}.band .wrap{z-index:2}
-@media (max-width:520px){.stages button{padding:8px 11px;font-size:11px;letter-spacing:.06em}}
-
-/* ===== v7 : problème + quiz ===== */
-.problem{padding-block:120px 20px}
-.problem h2{margin-top:18px;max-width:900px}
-.pb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin-top:56px}
-.pb-grid article{background:var(--ink);padding:40px 28px 40px 0;display:flex;flex-direction:column;gap:14px}
-.pb-grid article + article{padding-left:28px}
-.pb-grid .n{font-family:var(--serif);color:var(--gold);font-size:15px}
-.pb-link{display:inline-block;margin-top:28px;color:var(--butter);text-underline-offset:5px;font-weight:600}
-@media (max-width:860px){.pb-grid article + article{padding-left:0}}
-.quiz{border:1px solid #D6CDB8;border-radius:8px;padding:30px 28px;display:flex;flex-direction:column;gap:22px;background:#EFE6D3}
-.quiz-head{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:flex-end}
-.quiz-step{font-size:13px;letter-spacing:.14em;color:#5C5446}
-.quiz-q{font-family:var(--serif);font-size:22px;margin:0 0 14px}
-.quiz-opts{display:flex;flex-wrap:wrap;gap:10px}
-.quiz-opts button{font:500 15px var(--sans);color:var(--ink);background:var(--cream);border:1px solid #D6CDB8;border-radius:999px;padding:12px 20px;min-height:46px;cursor:pointer;transition:background .2s ease,border-color .2s ease}
-.quiz-opts button:hover{border-color:var(--ink)}
-.quiz-res{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
-.quiz-res h4{margin:6px 0 8px;font-family:var(--serif);font-weight:400;font-size:30px}
-.quiz-res p{color:#5C5446;max-width:520px}
-.quiz-acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.quiz-acts .again{background:none;border:0;font:600 14px var(--sans);color:#5C5446;text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px}
-.disclaimer{flex-basis:100%;font-size:12px;color:var(--dim);max-width:720px}
-@media (max-width:420px){.brand{font-size:13px;letter-spacing:.16em;white-space:nowrap}.nav-links .nav-cta{padding:9px 14px;font-size:12px;letter-spacing:.08em}}
-
-/* ===== v8 : rythme clair / sombre =====
-   Charbon = tension, effort, émotion (accueil, problème, coach, consultation).
-   Crème   = clarté, réponses, chiffres (distances, méthode, offres, FAQ). */
-.light{--lt-ink:#161513;--lt-muted:#5C5446;--lt-dim:#857C6A;--lt-line:#D6CDB8;--lt-card:#EFE6D3;--lt-gold:#8C6A2A;
-  background:var(--cream);color:var(--lt-ink);box-shadow:0 0 0 100vmax var(--cream);clip-path:inset(0 -100vmax)}
-.faq.light{box-shadow:none;clip-path:none}
-.light .eyebrow,.light em{color:var(--lt-gold)}
-.light .muted,.light p.muted{color:var(--lt-muted)}
-.light h2,.light h3,.light h4{color:var(--lt-ink)}
-/* distances */
-.dist-wrap.light{margin-top:90px;padding-block:90px}
-.light .dist{border-color:var(--lt-line)}
-.light .dist div + div{border-color:var(--lt-line)}
-.light .dist small,.light .dist-cap{color:var(--lt-dim)}
-.light .dist strong{color:var(--lt-ink)}
-.light .dist strong span{color:var(--lt-muted)}
-.light .dist-cap span{color:var(--lt-gold)}
-.light .stages{border-color:var(--lt-line)}
-.light .stages button{color:var(--lt-muted)}
-.light .stages button[aria-pressed="true"]{background:var(--ink);color:var(--butter)}
-/* méthode */
-#methode.light{padding-block:130px;margin-top:0}
-.light .pillars{background:var(--lt-line);border-color:var(--lt-line)}
-.light .pillars article{background:var(--cream)}
-.light .pillars .n{color:var(--lt-gold)}
-.light .day{background:var(--lt-card);border-color:var(--lt-line);color:var(--lt-ink)}
-.light .day.rest{background:transparent}
-.light .day .d{color:var(--lt-dim)}
-.light .day .m{color:var(--lt-muted)}
-.light .day .bar{background:var(--lt-line)}
-.light .day.choice .or{color:var(--lt-gold)}
-.light .week button.day:hover{border-color:var(--lt-muted)}
-.light .week button.day.choice[aria-pressed="false"]{border-color:#B8913F}
-.light .week button.day[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-.light .week button.day[aria-pressed="true"] .d,.light .week button.day[aria-pressed="true"] .m{color:var(--muted)}
-.light .week button.day[aria-pressed="true"] .or{color:var(--gold)}
-.light .detail{background:var(--lt-card);border-color:var(--lt-line)}
-.light .detail .meta{color:var(--lt-gold)}
-.light .detail p{color:var(--lt-ink)}
-.light .detail .why{color:var(--lt-muted)}
-.light .seg{border-color:var(--lt-line)}
-.light .seg button{color:var(--lt-muted)}
-.light .seg button[aria-pressed="true"]{background:var(--ink);color:var(--butter)}
-.light .legend{color:var(--lt-dim)}
-/* faq */
-.light .faq-list,.light details{border-color:var(--lt-line)}
-.light summary{color:var(--lt-ink)}
-.light summary::after{color:var(--lt-gold)}
-.light details p{color:var(--lt-muted)}
 </style>
 </head>
 <body>
-<div class="page">
-  <div class="nav-bar" id="navbar">
-    <div class="wrap">
-      <header class="nav">
-        <a class="brand" href="#top">NOAH BROSSEAU</a>
-        <nav class="nav-links" aria-label="Navigation principale">
-          <a href="#methode">Méthode</a>
-          <a href="#offres">Offres</a>
-          <a href="#processus">Processus</a>
-          <a href="#faq">FAQ</a>
-          <a class="nav-cta" href="#consultation">Consultation</a>
-        </nav>
-      </header>
-    </div>
+
+<div class="nav-bar" id="navbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">NOAH BROSSEAU</a>
+    <a class="btn btn-primary" href="#commencer">Commencer</a>
   </div>
-
-  <section id="top" class="hero3d">
-    <video class="hero-video" id="herovid" muted playsinline loop preload="auto" poster="/media/hero-l.jpg" aria-hidden="true"></video><div class="vig" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="hero">
-        <div class="eyebrow fade">Coaching triathlon · En ligne, où que tu sois</div>
-        <h1 class="hl"><span><span class="w on">Nager.</span></span><span><span class="w">Rouler.</span></span><span><span class="w">Courir.</span></span><span><span><em>Avec intention.</em></span></span></h1>
-        <div class="hero-row">
-          <p class="lead fade">Un entraînement bâti par un kinésiologue. Chaque séance a une raison, chaque semaine s'adapte à ta vie, et chaque ligne de départ te trouve prêt.</p>
-          <div class="ctas fade">
-            <a class="btn btn-primary magnet" href="#consultation">Consultation
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="https://calendly.com/brosseaunoah/appel-decouverte-coaching-triathlon">Appel gratuit</a>
-          </div>
-        </div>
-        <div class="hero-row fade" style="align-items:center">
-          <div class="hud" aria-hidden="true"><div class="hud-item on"><span>01 · Nage</span><i><b></b></i></div><div class="hud-item"><span>02 · Vélo</span><i><b></b></i></div><div class="hud-item"><span>03 · Course</span><i><b></b></i></div></div>
-          <div class="scroll-hint"><span></span>Défiler</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="quote" aria-label="Citation">
-    <span class="q-line" aria-hidden="true"></span>
-    <p data-reveal>« La constance bat l'intensité. »</p>
-  </section>
-
-  <div class="wrap">
-    <div class="proof" data-reveal style="border-top:0">
-      <div><b>Kinésiologie</b><span>Université de Sherbrooke</span></div>
-      <div><b>Triathlète</b><span>Compétiteur · Triathlon Québec</span></div>
-      <div><b>Plans flexibles</b><span>Temps + intensité, jamais figés</span></div>
-      <div><b>Réponse en 24 h</b><span>Par une vraie personne : moi</span></div>
-    </div>
-
-    <div class="dist-wrap light" id="dist">
-      <div class="stages" role="group" aria-label="Choisir une distance">
-        <button type="button" data-s="0" aria-pressed="false">Sprint</button>
-        <button type="button" data-s="1" aria-pressed="false">Olympique</button>
-        <button type="button" data-s="2" aria-pressed="false">70.3</button>
-        <button type="button" data-s="3" aria-pressed="true">Ironman</button>
-      </div>
-      <div class="dist">
-        <div><small>Nage</small><strong><b class="dv" data-k="0">3,8</b><span> km</span></strong></div>
-        <div><small>Vélo</small><strong><b class="dv" data-k="1">180</b><span> km</span></strong></div>
-        <div><small>Course</small><strong><b class="dv" data-k="2">42,2</b><span> km</span></strong></div>
-      </div>
-      <div class="dist-cap">Du premier sprint à l'Ironman complet · <span id="dist-name">Ironman</span></div>
-    </div>
-
-    <section class="problem" aria-labelledby="pb-title">
-      <div class="eyebrow">Le problème</div>
-      <h2 id="pb-title">Beaucoup de triathlètes s'entraînent plus.<br><em>Peu s'entraînent mieux.</em></h2>
-      <div class="pb-grid" data-reveal>
-        <article><div class="n">01</div><h3>Du volume sans structure</h3><p class="muted">Les heures s'accumulent sans progression claire. La fatigue monte, les temps stagnent.</p></article>
-        <article><div class="n">02</div><h3>Trois sports, trois plans</h3><p class="muted">La nage, le vélo et la course se disputent ton énergie au lieu de se compléter. Personne ne gère la charge totale.</p></article>
-        <article><div class="n">03</div><h3>Des blessures qu'on voit venir trop tard</h3><p class="muted">Tendons, mollets, genoux : la course encaisse tout. Sans musculation ni récupération planifiées, la saison s'arrête avant la course.</p></article>
-      </div>
-      <a class="pb-link" href="#methode">Ma méthode règle ces trois problèmes →</a>
-    </section>
-  </div>
-  <section class="band" aria-label="Manifeste">
-    <img src="/media/storm.jpg" alt="Noah en course sous un ciel d'orage" loading="lazy" decoding="async">
-    <div class="wrap"><p data-reveal>La performance ne vient pas du plan le plus dur. Elle vient du plan <em>que tu vas vraiment suivre</em>, semaine après semaine, saison après saison.</p></div>
-  </section>
-  <div class="wrap">
-
-    <section id="methode" class="light">
-      <div class="m-head">
-        <div style="display:flex;flex-direction:column;gap:18px">
-          <div class="eyebrow">La méthode</div>
-          <h2>Trois piliers.<br><em>Zéro séance inutile.</em></h2>
-          <p class="muted" style="max-width:440px">Chaque détail compte, du bonnet qu'on ajuste à la dernière foulée. Rien n'est laissé au hasard.</p>
-        </div>
-        <figure class="m-photo" data-reveal><img src="/media/pool.jpg" alt="Noah ajuste son bonnet avant une séance de nage" loading="lazy" decoding="async"></figure>
-      </div>
-      <div class="pillars" data-reveal>
-        <article><div class="n">01</div><h3>Physiologie</h3><p class="muted">Zones, charge, récupération. Chaque séance a une raison d'exister, fondée sur la kinésiologie et la recherche, pas sur la mode.</p></article>
-        <article><div class="n">02</div><h3>Flexibilité</h3><p class="muted">Des blocs en temps et en intensité, des choix dans ta semaine. Ton plan s'adapte à ton horaire au lieu de s'effondrer au premier imprévu.</p></article>
-        <article><div class="n">03</div><h3>Mental</h3><p class="muted">Motivation, gestion de course, constance. La psychologie du sport fait partie de l'entraînement, pas d'un extra.</p></article>
-      </div>
-
-      <div class="week-head" data-reveal>
-        <div style="display:flex;flex-direction:column;gap:14px">
-          <div class="eyebrow">À quoi ça ressemble</div>
-          <h2 style="font-size:clamp(34px,4.4vw,60px)">Ton plan plie. <em>Il ne casse pas.</em></h2>
-        </div>
-        <p class="muted" style="max-width:440px">Chaque séance est prescrite en durée et en intensité sur 10. Certains jours, c'est toi qui choisis. Exemple d'une semaine de développement d'environ 6 h.</p>
-      </div>
-      <div class="week" role="group" aria-label="Semaine type, choisis un jour">
-        <button type="button" class="day rest" data-day="lun" aria-pressed="false"><span class="d">LUN</span><span class="s">Repos</span><span class="m">Mobilité 15 min</span><span class="bar"><i style="width:10%"></i></span></button>
-        <button type="button" class="day" data-day="mar" aria-pressed="true"><span class="d">MAR</span><span class="s">Course</span><span class="m">45 min · 6/10<br>Intervalles</span><span class="bar"><i style="width:60%"></i></span></button>
-        <button type="button" class="day choice" data-day="mer" aria-pressed="false"><span class="d">MER</span><span class="or">Au choix</span><span class="s" id="mer-s">Nage 40 min</span><span class="m" id="mer-m">ou muscu 45 min · 5/10</span><span class="bar"><i style="width:50%"></i></span></button>
-        <button type="button" class="day" data-day="jeu" aria-pressed="false"><span class="d">JEU</span><span class="s">Vélo</span><span class="m">60 min · 4/10<br>Endurance</span><span class="bar"><i style="width:40%"></i></span></button>
-        <button type="button" class="day rest" data-day="ven" aria-pressed="false"><span class="d">VEN</span><span class="s">Repos</span><span class="m">Récupération complète</span><span class="bar"><i style="width:0%"></i></span></button>
-        <button type="button" class="day" data-day="sam" aria-pressed="false"><span class="d">SAM</span><span class="s">Vélo long</span><span class="m">2 h · 4/10<br>+ course 15 min</span><span class="bar"><i style="width:45%"></i></span></button>
-        <button type="button" class="day" data-day="dim" aria-pressed="false"><span class="d">DIM</span><span class="s">Course longue</span><span class="m">70 min · 3/10<br>Facile</span><span class="bar"><i style="width:30%"></i></span></button>
-      </div>
-      <div class="detail" id="detail" aria-live="polite">
-        <div style="display:flex;flex-direction:column;gap:10px">
-          <div class="meta" id="d-meta">Mardi · 45 min · 6/10</div>
-          <h4 id="d-title">Course, intervalles</h4>
-          <div class="seg" id="d-seg" hidden role="group" aria-label="Choix du mercredi"><button type="button" data-opt="nage" aria-pressed="true">Nage</button><button type="button" data-opt="muscu" aria-pressed="false">Muscu</button></div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:10px">
-          <p id="d-what">6 × 3 min à ton allure de 10 km, 2 min de récupération au trot entre chaque.</p>
-          <p class="why" id="d-why">Pourquoi : développe la vitesse au seuil sans t'épuiser pour le reste de la semaine.</p>
-        </div>
-      </div>
-            <div class="legend"><span>Touche un jour pour voir la séance</span><span>Barre dorée : intensité</span><span>Contour doré : c'est toi qui choisis</span></div>
-    </section>
-
-    <section class="fit" aria-label="Pour qui" data-reveal>
-      <article class="yes">
-        <div class="eyebrow">C'est pour toi si</div>
-        <ul>
-          <li>Tu vises un sprint, un 70.3 ou un Ironman complet et tu veux y arriver en forme, pas en miettes.</li>
-          <li>Tu as un emploi, des études ou une famille, et ton horaire bouge.</li>
-          <li>Tu veux comprendre pourquoi tu fais chaque séance.</li>
-          <li>Tu veux progresser sans te blesser.</li>
-        </ul>
-      </article>
-      <article class="no">
-        <div class="eyebrow" style="color:var(--dim)">Ce n'est pas pour toi si</div>
-        <ul>
-          <li>Tu cherches un plan à suivre seul, sans jamais donner de nouvelles.</li>
-          <li>Tu crois que plus dur veut toujours dire mieux.</li>
-          <li>Tu n'es pas prêt à me dire chaque semaine comment tu te sens.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="coach">
-      <figure class="coach-photo"><img src="/media/coach.jpg" alt="Noah à vélo, bras ouverts, au coucher du soleil" loading="lazy" decoding="async"></figure>
-      <div class="coach-text" data-reveal>
-        <div class="eyebrow">Ton coach</div>
-        <h2>Noah<br>Brosseau</h2>
-        <p class="lead" style="max-width:none">Triathlète compétitif, ancien joueur de soccer et étudiant en kinésiologie à l'Université de Sherbrooke. J'entraîne des athlètes de l'Estrie qui veulent progresser sans sacrifier le reste de leur vie.</p>
-        <p class="muted">Ce que j'applique à mes athlètes, je le teste d'abord sur moi : chaque bloc, chaque course, chaque erreur. Tu ne parles pas à une équipe ni à un robot. Tu me parles à moi.</p>
-        <div class="facts">
-          <div><b>Kinésiologie</b><span>Université de Sherbrooke</span></div>
-          <div><b>Triathlon</b><span>Compétiteur · Triathlon Québec</span></div>
-          <div><b>Soccer</b><span>Ancien joueur</span></div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section id="offres" class="offers">
-    <div class="wrap">
-      <div class="offers-head">
-        <h2>Les offres</h2>
-        <p>Des prix clairs, sans frais d'ouverture. Aucun paiement avant notre appel découverte.</p>
-      </div>
-      <div class="quiz" id="quiz">
-        <div class="quiz-head">
-          <div><div class="tag" style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5C5446">Pas sûr de ton choix ?</div>
-          <h3 style="margin-top:8px">Trouve ton offre en 3 questions.</h3></div>
-          <div class="quiz-step" id="qz-step">1 / 3</div>
-        </div>
-        <div class="quiz-body" id="qz-body"></div>
-      </div>
-      <div class="cards">
-        <article class="card" data-tilt>
-          <div class="tag">Pour te situer</div>
-          <h3>Bilan performance</h3>
-          <div class="price">99 $ <small>· 90 min</small></div>
-          <p>Tes zones, tes forces, tes limites. Crédité en entier si tu commences un coaching dans le mois.</p>
-          <ul><li>Tests terrain course et vélo</li><li>Zones de FC et d'allure</li><li>Dépistage mobilité et blessures</li><li>Rapport écrit et priorités</li></ul>
-          <a class="pick" href="#consultation" data-offre="Bilan performance">Choisir le bilan →</a>
-        </article>
-        <article class="card" data-tilt>
-          <div class="tag">Pour une course</div>
-          <h3>Plan objectif course</h3>
-          <div class="price">199 $ <small>· 12 sem.</small></div>
-          <p>Un plan sur mesure pour une course précise. Tu t'entraînes en autonomie, avec un point de contrôle à mi-parcours.</p>
-          <ul><li>Appel de départ</li><li>Plan nage · vélo · course · muscu</li><li>Révision à la 6ᵉ semaine</li><li>Stratégie de course et nutrition</li></ul>
-          <a class="pick" href="#consultation" data-offre="Plan objectif course">Choisir le plan →</a>
-        </article>
-        <article class="card" data-tilt>
-          <div class="tag">Suivi</div>
-          <h3>Coaching Essentiel</h3>
-          <div class="price">129 $ <small>/ mois</small></div>
-          <p>Un vrai coach, sans le prix d'un club. Pour l'athlète autonome qui veut une structure intelligente.</p>
-          <ul><li>Bilan de départ inclus</li><li>Plan ajusté aux 2 semaines</li><li>Messagerie, réponse en 48 h</li><li>Bilan mensuel écrit</li></ul>
-          <a class="pick" href="#consultation" data-offre="Coaching Essentiel">Choisir l'Essentiel →</a>
-        </article>
-        <article class="card feat" data-tilt>
-          <div class="tag">Le plus choisi</div>
-          <h3>Coaching Performance</h3>
-          <div class="price">189 $ <small>/ mois</small></div>
-          <p>Le suivi complet : ton plan bouge chaque semaine avec ta vie, ta forme et tes données.</p>
-          <ul><li>Tout l'Essentiel, plus :</li><li>Ajustement chaque semaine</li><li>Analyse Strava / Garmin</li><li>Musculation et prévention</li><li>Appel vidéo mensuel</li><li>Messagerie, réponse en 24 h</li></ul>
-          <a class="btn btn-primary magnet" href="#consultation" data-offre="Coaching Performance">Consultation</a>
-        </article>
-      </div>
-      <div class="terms">
-        <div><b>Engagement 3 mois</b>, puis au mois, sans frais d'annulation.</div>
-        <div><b>Tarif fondateur</b> : −20 % à vie pour les 5 prochains athlètes.</div>
-        <div><b>3 mois payés d'avance</b> : −10 % sur les coachings.</div>
-        <div>Prix en dollars canadiens.</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="processus" class="process">
-    <div class="wrap">
-      <div class="eyebrow" style="color:var(--butter)">Le processus</div>
-      <h2 style="margin-top:18px">De ta consultation<br>à ta <em style="color:var(--butter)">première séance</em>.</h2>
-      <div class="steps-wrap"><div class="steps-line" id="steps-line"></div>
-      <div class="steps">
-        <article><div class="n">1</div><div class="when">3 minutes</div><b>Tu demandes ta consultation</b><p>Ton objectif, ta semaine type, ton niveau. Juste assez pour que notre premier échange soit utile.</p></article>
-        <article><div class="n">2</div><div class="when">En 24 h</div><b>Je te réponds</b><p>Je lis ta demande moi-même et je te dis honnêtement si je suis le bon coach pour toi. Par texto ou par courriel, comme tu préfères.</p></article>
-        <article><div class="n">3</div><div class="when">20 minutes</div><b>Appel découverte</b><p>On choisit l'offre ensemble et on fixe tes priorités. Gratuit, sans engagement.</p></article>
-        <article><div class="n">4</div><div class="when">En 5 jours</div><b>Ton plan est prêt</b><p>Bâti pour toi, ajusté dès ta première semaine. Le paiement se fait seulement à cette étape.</p></article>
-      </div></div>
-    </div>
-  </section>
-
-  <section id="faq" class="faq light">
-    <div class="wrap">
-      <div style="display:flex;flex-direction:column;gap:18px">
-        <div class="eyebrow">Questions</div>
-        <h2>Avant de <em>commencer</em>.</h2>
-        <p class="muted">Une autre question ? Écris-la dans ta demande de consultation, je te réponds en 24 h.</p>
-      </div>
-      <div class="faq-list" data-reveal>
-        <details><summary>Je débute en triathlon. Est-ce pour moi ?</summary><p>Oui. Un premier sprint est un excellent objectif. On commence par ta base actuelle et on construit progressivement, en priorisant la technique de nage et la prévention des blessures.</p></details>
-        <details><summary>Je n'ai que 5 ou 6 heures par semaine.</summary><p>C'est suffisant pour un sprint ou un olympique bien préparé. Le plan est bâti autour de tes heures réelles, pas d'un idéal qui ne tiendra pas.</p></details>
-        <details><summary>Comment je reçois mon plan ?</summary><p>Dans un document clair, avec chaque séance en durée et en intensité. Avec le Coaching Performance, j'analyse aussi tes séances Strava ou Garmin chaque semaine.</p></details>
-        <details><summary>Je n'habite pas au Québec.</summary><p>Aucun problème : le coaching se fait entièrement en ligne, peu importe où tu vis. Seul le Bilan performance se fait en personne, à Sherbrooke.</p></details>
-        <details><summary>Comment fonctionne l'engagement ?</summary><p>Les coachings commencent par 3 mois, le temps de voir de vrais progrès. Ensuite, c'est au mois, sans frais d'annulation.</p></details>
-        <details><summary>Mes assurances remboursent-elles ?</summary><p>Pas pour l'instant. Les reçus d'assurance en kinésiologie exigent l'accréditation FKQ, que je n'ai pas encore comme étudiant.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section id="consultation" class="apply"><video class="apply-video" id="finvid" muted playsinline loop preload="none" poster="/media/finish-l.jpg" aria-hidden="true"></video>
-    <div class="wrap">
-      <div class="apply-intro">
-        <div class="eyebrow">Consultation</div>
-        <h2>Ta prochaine ligne de départ <em>commence ici.</em></h2>
-        <ul class="promise">
-          <li><span>01</span>Réponse personnelle en 24 h</li>
-          <li><span>02</span>Appel découverte gratuit de 20 minutes</li>
-          <li><span>03</span>Aucun paiement avant notre appel</li>
-        </ul>
-        <p class="alt">Tu préfères parler d'abord ? <a href="https://calendly.com/brosseaunoah/appel-decouverte-coaching-triathlon">Réserve directement ton appel</a>.</p>
-      </div>
-
-      <form class="app" name="candidature" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="candidature">
-        <p class="hidden"><label>Ne pas remplir : <input name="bot-field"></label></p>
-        <div class="row">
-          <label class="f"><span>Prénom <i>*</i></span><input id="prenom" type="text" name="prenom" autocomplete="given-name" required></label>
-          <label class="f"><span>Nom <i>*</i></span><input id="nom" type="text" name="nom" autocomplete="family-name" required></label>
-        </div>
-        <div class="row">
-          <label class="f"><span>Courriel <i>*</i></span><input id="courriel" type="email" name="courriel" autocomplete="email" required></label>
-          <label class="f"><span>Téléphone <i>*</i></span><input id="telephone" type="tel" name="telephone" autocomplete="tel" placeholder="819 555-0123" required></label>
-        </div>
-        <label class="f"><span>Ville ou région <i>*</i></span><input id="ville" type="text" name="ville" placeholder="Sherbrooke, Magog, Montréal…" required></label>
-        <fieldset class="f">
-          <legend>Tu t'entraînes pour <i>*</i></legend>
-          <div class="chips">
-            <label class="chip"><input type="checkbox" name="sports" value="Triathlon"><span>Triathlon</span></label>
-            <label class="chip"><input type="checkbox" name="sports" value="Nage"><span>Nage</span></label>
-            <label class="chip"><input type="checkbox" name="sports" value="Vélo"><span>Vélo</span></label>
-            <label class="chip"><input type="checkbox" name="sports" value="Course"><span>Course</span></label>
-            <label class="chip"><input type="checkbox" name="sports" value="Trail"><span>Trail</span></label>
-            <label class="chip"><input type="checkbox" name="sports" value="Autre"><span>Autre</span></label>
-          </div>
-        </fieldset>
-        <label class="f"><span>Ton objectif principal <i>*</i></span><textarea id="objectif" name="objectif" placeholder="Ex. Demi-Ironman de Mont-Tremblant, juin 2027, sous 5 h 30" required></textarea></label>
-        <label class="f"><span>Ton niveau actuel</span><textarea id="niveau" name="niveau" placeholder="Ta dernière course et ton temps, ou ce que tu fais en ce moment"></textarea></label>
-        <div class="row">
-          <label class="f"><span>Heures par semaine <i>*</i></span>
-            <select id="heures" name="heures" required>
-              <option value="">Choisir</option><option>Moins de 5 h</option><option>5 à 8 h</option><option>8 à 12 h</option><option>Plus de 12 h</option>
-            </select>
-          </label>
-          <label class="f"><span>Offre qui t'intéresse</span>
-            <select id="offre" name="offre">
-              <option>Je ne sais pas encore</option><option>Bilan performance</option><option>Plan objectif course</option><option>Coaching Essentiel</option><option>Coaching Performance</option>
-            </select>
-          </label>
-        </div>
-        <label class="f"><span>Qu'attends-tu de ton coach ?</span><textarea id="attentes" name="attentes" placeholder="Structure, motivation, technique, prévention des blessures…"></textarea></label>
-        <label class="f"><span>Comment m'as-tu trouvé ?</span>
-          <select id="source" name="source"><option value="">Choisir</option><option>Instagram</option><option>Strava</option><option>Bouche-à-oreille</option><option>Autre</option></select>
-        </label>
-        <div class="form-foot">
-          <small>Aucun paiement avant notre appel. Tes infos restent entre nous.</small>
-          <button class="btn btn-primary magnet" type="submit">Demander ma consultation</button>
-        </div>
-      </form>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap">
-      <div class="brand" style="font-size:16px">NOAH BROSSEAU</div>
-      <nav aria-label="Liens">
-        <a href="https://www.strava.com/athletes/91064950">Strava</a>
-        <a href="https://calendly.com/brosseaunoah/appel-decouverte-coaching-triathlon">Réserver un appel</a>
-        <a href="/liens/">Tous mes liens</a>
-      </nav>
-      <span class="sel">brosseaunoah@gmail.com</span>
-      <span>© 2026 · Sherbrooke, Québec</span>
-      <small class="disclaimer">Les programmes ne remplacent pas un avis médical. Si tu as une blessure ou une condition particulière, consulte un professionnel de la santé avant de commencer.</small>
-    </div>
-  </footer>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<section id="top" class="hero">
+  <video id="herovid" muted playsinline loop autoplay preload="auto" poster="/media/hero-l.jpg" aria-hidden="true"></video>
+  <div class="wrap">
+    <div class="eyebrow">Coaching en sports d'endurance · En ligne</div>
+    <h1><span>Courir. Rouler.</span><span>Nager. <em>Avec intention.</em></span></h1>
+    <div class="hero-row">
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <p class="lead">Un accompagnement 1 à 1 en course, vélo et triathlon, bâti sur la kinésiologie. Un plan qui s'adapte à ta vie, et quelqu'un qui le suit avec toi.</p>
+        <p class="price">À partir de <b>150 $</b> / mois</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#commencer">Commencer
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#comment">Comment ça marche</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="coach" aria-labelledby="coach-title">
+    <figure data-reveal><img src="/media/coach.jpg" alt="Noah à vélo, bras ouverts, au coucher du soleil" loading="lazy" decoding="async"></figure>
+    <div class="coach-text" data-reveal>
+      <div class="eyebrow">Ton coach</div>
+      <h2 id="coach-title">Noah<br>Brosseau</h2>
+      <p class="lead" style="max-width:none">Triathlète, ancien joueur de soccer de haut niveau et étudiant en kinésiologie à l'Université de Sherbrooke. J'accompagne des gens qui ont une vie chargée et un objectif en endurance : un premier 10 km, un triathlon, un retour en forme sérieux.</p>
+      <p class="muted">Ce que j'applique à mes athlètes, je le teste d'abord sur moi. Tu ne parles pas à une application. Tu me parles à moi.</p>
+      <div class="facts">
+        <div><b>Kinésiologie</b><span>Université de Sherbrooke</span></div>
+        <div><b>Triathlète</b><span>Compétiteur · Triathlon Québec</span></div>
+        <div><b>Suivi 1 à 1</b><span>100 % en ligne, où que tu sois</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section id="comment" class="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="eyebrow">Comment ça marche</div>
+    <h2 id="how-title" style="margin-top:16px">Trois étapes. <em>C'est tout.</em></h2>
+    <div class="steps" data-reveal>
+      <article><div class="n">1</div><div class="when">3 minutes</div><b>Tu remplis le formulaire</b><p>Ton objectif, ton niveau, ta semaine type. Juste assez pour que notre appel soit utile.</p></article>
+      <article><div class="n">2</div><div class="when">20 minutes · gratuit</div><b>On s'appelle</b><p>Tu choisis ta plage horaire tout de suite après. On regarde ensemble si je suis le bon coach pour toi, et quelle formule te convient.</p></article>
+      <article><div class="n">3</div><div class="when">En 5 jours</div><b>Ton plan est prêt</b><p>Bâti pour toi, ajusté dès ta première semaine. Aucun paiement avant cette étape.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="commencer" class="apply" aria-labelledby="apply-title">
+  <video id="finvid" muted playsinline loop preload="none" poster="/media/finish-l.jpg" aria-hidden="true"></video>
+  <div class="wrap">
+    <div class="apply-intro">
+      <div class="eyebrow">Commencer</div>
+      <h2 id="apply-title">Parle-moi <em>de toi.</em></h2>
+      <ul class="promise">
+        <li><span>01</span>Appel découverte gratuit de 20 minutes</li>
+        <li><span>02</span>À partir de 150 $ par mois</li>
+        <li><span>03</span>Aucun paiement avant notre appel</li>
+      </ul>
+    </div>
+
+    <form class="app" name="candidature" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="candidature">
+      <p class="hidden"><label>Ne pas remplir : <input name="bot-field"></label></p>
+      <div class="row">
+        <label class="f"><span>Prénom <i>*</i></span><input type="text" name="prenom" autocomplete="given-name" required></label>
+        <label class="f"><span>Nom <i>*</i></span><input type="text" name="nom" autocomplete="family-name" required></label>
+      </div>
+      <div class="row">
+        <label class="f"><span>Courriel <i>*</i></span><input type="email" name="courriel" autocomplete="email" required></label>
+        <label class="f"><span>Téléphone</span><input type="tel" name="telephone" autocomplete="tel" placeholder="819 555-0123"></label>
+      </div>
+      <label class="f"><span>Ville ou pays <i>*</i></span><input type="text" name="ville" placeholder="Sherbrooke, Montréal, Paris…" required></label>
+      <fieldset class="f">
+        <legend>Tu t'entraînes pour <i>*</i></legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="sports" value="Course"><span>Course</span></label>
+          <label class="chip"><input type="checkbox" name="sports" value="Triathlon"><span>Triathlon</span></label>
+          <label class="chip"><input type="checkbox" name="sports" value="Vélo"><span>Vélo</span></label>
+          <label class="chip"><input type="checkbox" name="sports" value="Trail"><span>Trail</span></label>
+          <label class="chip"><input type="checkbox" name="sports" value="Remise en forme"><span>Remise en forme</span></label>
+        </div>
+      </fieldset>
+      <label class="f"><span>Ton objectif <i>*</i></span><textarea name="objectif" placeholder="Ex. Mon premier triathlon sprint à l'été 2027" required></textarea></label>
+      <label class="f"><span>Où tu en es en ce moment</span><textarea name="niveau" placeholder="Ce que tu fais par semaine, ta dernière course, une blessure à surveiller…"></textarea></label>
+      <div class="row">
+        <label class="f"><span>Heures par semaine <i>*</i></span>
+          <select name="heures" required>
+            <option value="">Choisir</option><option>Moins de 4 h</option><option>4 à 7 h</option><option>7 à 10 h</option><option>Plus de 10 h</option>
+          </select>
+        </label>
+        <label class="f"><span>Comment m'as-tu trouvé ?</span>
+          <select name="source"><option value="">Choisir</option><option>Instagram</option><option>Strava</option><option>Bouche-à-oreille</option><option>Autre</option></select>
+        </label>
+      </div>
+      <div class="form-foot">
+        <small>Ensuite, tu choisis ta plage horaire pour notre appel. Tes infos restent entre nous.</small>
+        <button class="btn btn-primary" type="submit">Envoyer</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="font-size:15px">NOAH BROSSEAU</div>
+    <nav aria-label="Liens">
+      <a href="https://www.strava.com/athletes/91064950">Strava</a>
+      <a href="/liens/">Tous mes liens</a>
+      <a href="mailto:brosseaunoah@gmail.com">brosseaunoah@gmail.com</a>
+    </nav>
+    <span>© 2026 · Sherbrooke, Québec</span>
+    <small class="disclaimer">Les programmes ne remplacent pas un avis médical. Si tu as une blessure ou une condition particulière, consulte un professionnel de la santé avant de commencer.</small>
+  </div>
+</footer>
+
 <script>
 (function(){
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-/* nav */
 var nav=document.getElementById('navbar');
 function onScroll(){nav.classList.toggle('solid',scrollY>40);}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-/* offers -> form */
-document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('offre');if(s)s.value=a.getAttribute('data-offre');});});
-var form=document.querySelector('form.app');
-form.addEventListener('submit',function(e){if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();var c=form.querySelector('.chips');c.scrollIntoView({block:'center'});c.style.outline='2px solid #E2C275';c.style.outlineOffset='6px';c.style.borderRadius='8px';}});
-
-/* interactive week */
-var D={
- lun:['Lundi · 15 min · 1/10','Repos actif, mobilité','Hanches, chevilles, haut du dos. 15 minutes, sans effort.','Pourquoi : le repos fait partie du plan. C\'est là que ton corps s\'adapte.'],
- mar:['Mardi · 45 min · 6/10','Course, intervalles','6 × 3 min à ton allure de 10 km, 2 min de récupération au trot entre chaque.','Pourquoi : développe la vitesse au seuil sans t\'épuiser pour le reste de la semaine.'],
- mer_nage:['Mercredi · 40 min · 5/10','Nage, technique et volume','Éducatifs de technique, puis 10 × 100 m avec 20 s de récupération.','Pourquoi : en triathlon, l\'efficacité en nage économise ton énergie pour le vélo et la course.'],
- mer_muscu:['Mercredi · 45 min · 5/10','Musculation complète','Fessiers, gainage, mollets et dos. Charges modérées, mouvements contrôlés.','Pourquoi : un corps solide encaisse mieux le volume de course et se blesse moins.'],
- jeu:['Jeudi · 60 min · 4/10','Vélo, endurance','Zone 2 continue, cadence fluide autour de 85 à 90 tours par minute.','Pourquoi : construit ton moteur aérobie, la base de toutes les distances.'],
- ven:['Vendredi · repos','Récupération complète','Sommeil, hydratation, alimentation. Aucune séance.','Pourquoi : arriver frais au bloc du week-end vaut plus qu\'une séance de plus.'],
- sam:['Samedi · 2 h 15 · 4/10','Vélo long + transition','2 h de vélo en endurance, suivies de 15 min de course dès la descente du vélo.','Pourquoi : la brique vélo-course apprend à tes jambes à courir fatiguées, comme le jour J.'],
- dim:['Dimanche · 70 min · 3/10','Course longue, facile','Allure conversationnelle du début à la fin. Si tu ne peux pas parler, ralentis.','Pourquoi : développe l\'endurance avec un minimum de stress sur les articulations.']
-};
-var merOpt='nage', cur='mar';
-var days=[].slice.call(document.querySelectorAll('.week .day')), seg=document.getElementById('d-seg');
-function show(k){
-  cur=k; var key=k==='mer'?'mer_'+merOpt:k, d=D[key];
-  document.getElementById('d-meta').textContent=d[0];document.getElementById('d-title').textContent=d[1];
-  document.getElementById('d-what').textContent=d[2];document.getElementById('d-why').textContent=d[3];
-  seg.hidden=k!=='mer';
-  days.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.day===k?'true':'false');});
-}
-days.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.day);});});
-[].forEach.call(seg.querySelectorAll('button'),function(b){b.addEventListener('click',function(){
-  merOpt=b.dataset.opt;[].forEach.call(seg.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
-  document.getElementById('mer-s').textContent=merOpt==='nage'?'Nage 40 min':'Muscu 45 min';
-  document.getElementById('mer-m').textContent=merOpt==='nage'?'ou muscu 45 min · 5/10':'ou nage 40 min · 5/10';
-  show('mer');});});
-
-/* tilt + magnet (desktop only) */
-if(fine&&!reduce){
-  document.querySelectorAll('[data-tilt]').forEach(function(c){
-    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-      c.style.transform='perspective(900px) rotateX('+((.5-y)*7).toFixed(2)+'deg) rotateY('+((x-.5)*9).toFixed(2)+'deg) translateY(-4px)';
-      c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');});
-    c.addEventListener('pointerleave',function(){c.style.transform='';});
-  });
-  document.querySelectorAll('.magnet').forEach(function(m){
-    m.addEventListener('pointermove',function(e){var r=m.getBoundingClientRect();m.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.35).toFixed(1)+'px)';});
-    m.addEventListener('pointerleave',function(){m.style.transform='';});
-  });
-}
-
-/* scroll animations */
-if(window.gsap&&window.ScrollTrigger&&!reduce){
-  gsap.registerPlugin(ScrollTrigger);
-  gsap.from('.hl > span > span',{yPercent:115,duration:1.15,ease:'power4.out',stagger:.09,delay:.1});
-  gsap.from('.hero .fade',{opacity:0,y:24,duration:1,ease:'power3.out',stagger:.12,delay:.55});
-  gsap.utils.toArray('[data-reveal]').forEach(function(el){gsap.from(el,{y:46,opacity:0,duration:1.05,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});});
-  gsap.from('.week .bar i',{width:0,duration:1.2,ease:'power2.out',stagger:.06,scrollTrigger:{trigger:'.week',start:'top 85%',once:true}});
-  gsap.from('.week .day',{y:30,opacity:0,duration:.8,ease:'power3.out',stagger:.06,scrollTrigger:{trigger:'.week',start:'top 85%',once:true}});
-  gsap.from('.cards .card',{y:50,opacity:0,duration:1,ease:'power3.out',stagger:.1,scrollTrigger:{trigger:'.cards',start:'top 85%',once:true},clearProps:'transform,opacity'});
-  gsap.to('#steps-line',{scaleX:1,ease:'none',scrollTrigger:{trigger:'.steps-wrap',start:'top 85%',end:'bottom 55%',scrub:true}});
-  gsap.from('.steps article',{y:30,opacity:0,duration:.9,ease:'power3.out',stagger:.15,scrollTrigger:{trigger:'.steps-wrap',start:'top 80%',once:true}});
-}else{var l=document.getElementById('steps-line');if(l)l.style.transform='none';}
-})();
-</script>
-<script>
-(function(){
-var hero=document.querySelector('.hero3d'),v=document.getElementById('herovid'),
-    words=[].slice.call(document.querySelectorAll('.hl .w')),hud=[].slice.call(document.querySelectorAll('.hud-item')),
-    bars=hud.map(function(x){return x.querySelector('b');});
-var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* vidéos : portrait ou paysage, chargées seulement au besoin */
 var portrait=function(){return innerHeight>innerWidth*1.05;};
-var CUTS=[0,4.17,10.57,15.27];
-function pick(){var p=portrait();v.poster=p?'/media/hero-p.jpg':'/media/hero-l.jpg';var s=p?'/media/hero-p.mp4':'/media/hero-l.mp4';if(v.getAttribute('src')!==s){v.setAttribute('src',s);}}
-pick();
-if(reduce){words.forEach(function(w){w.classList.add('on');});bars.forEach(function(b){b.style.width='100%';});}
-else{
-  var p=v.play();if(p&&p.catch)p.catch(function(){words.forEach(function(w){w.classList.add('on');});});
-  v.addEventListener('playing',function(){hero.classList.add('playing');});
-  var last=-1;
-  (function tick(){var t=v.currentTime||0,ph=t<CUTS[1]?0:(t<CUTS[2]?1:2),f=Math.min(1,(t-CUTS[ph])/(CUTS[ph+1]-CUTS[ph]));
-    bars.forEach(function(b,i){b.style.width=(i<ph?100:(i===ph?f*100:0))+'%';});
-    if(ph!==last){last=ph;words.forEach(function(w,i){w.classList.toggle('on',i===ph);});hud.forEach(function(x,i){x.classList.toggle('on',i===ph);});}
-    requestAnimationFrame(tick);})();
-  new IntersectionObserver(function(es){if(es[0].isIntersecting){v.play().catch(function(){});}else{v.pause();}}).observe(hero);
-  var r;addEventListener('resize',function(){clearTimeout(r);r=setTimeout(function(){var was=v.currentTime;pick();v.currentTime=was;v.play().catch(function(){});},300);});
-}
-/* finish-line loop behind the form, loaded only when near */
+var hv=document.getElementById('herovid');
+if(reduce){hv.removeAttribute('autoplay');hv.poster=portrait()?'/media/hero-p.jpg':'/media/hero-l.jpg';}
+else{hv.poster=portrait()?'/media/hero-p.jpg':'/media/hero-l.jpg';hv.src=portrait()?'/media/hero-p.mp4':'/media/hero-l.mp4';var p=hv.play();if(p&&p.catch)p.catch(function(){});}
 var fv=document.getElementById('finvid');
-if(fv&&!reduce){new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!fv.getAttribute('src')){fv.src=portrait()?'/media/finish-p.mp4':'/media/finish-l.mp4';}fv.play().catch(function(){});}else{fv.pause();}},{rootMargin:'300px'}).observe(fv);}
-})();
-</script>
-<script>
-(function(){
-var S=[['Sprint',[0.75,20,5]],['Olympique',[1.5,40,10]],['70.3',[1.9,90,21.1]],['Ironman',[3.8,180,42.2]]];
-var els=[].slice.call(document.querySelectorAll('.dv')),btns=[].slice.call(document.querySelectorAll('.stages button')),nm=document.getElementById('dist-name');
-var cur=[3.8,180,42.2],raf=0;
-function fmt(v,k){if(k===1)return String(Math.round(v));var d=v<1?2:1;var s=v.toFixed(d);if(k===2&&Math.abs(v-Math.round(v))<0.05)s=String(Math.round(v));return s.replace('.',',');}
-function go(i,dur){var from=cur.slice(),to=S[i][1],t0=performance.now();nm.textContent=S[i][0];
-  btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false');});
-  cancelAnimationFrame(raf);(function f(now){var u=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-u,3);
-    cur=from.map(function(a,k){return a+(to[k]-a)*e;});els.forEach(function(el,k){el.textContent=fmt(cur[k],k);});
-    if(u<1)raf=requestAnimationFrame(f);})(t0);}
-btns.forEach(function(b){b.addEventListener('click',function(){auto=false;go(+b.dataset.s,700);});});
-var auto=true;
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  cur=[0,0,0];els.forEach(function(el,k){el.textContent=fmt(0,k);});
-  var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();
-    var i=0;go(0,900);var tm=setInterval(function(){if(!auto){clearInterval(tm);return;}i++;go(i,900);if(i>=3)clearInterval(tm);},1500);},{threshold:.4});
-  io.observe(document.getElementById('dist'));
-}
-})();
-</script>
-<script>
-(function(){
-var Q=[
- {q:'Quel est ton objectif ?',o:[['first','Ma première course'],['faster','Améliorer mes temps'],['long','Un 70.3 ou un Ironman'],['where','Savoir où j\'en suis']]},
- {q:'Quel encadrement veux-tu ?',o:[['solo','Un plan, je m\'organise seul'],['regular','Un suivi régulier'],['close','Un suivi serré, chaque semaine']]},
- {q:'Combien d\'heures par semaine peux-tu t\'entraîner ?',o:[['low','Moins de 5 h'],['mid','5 à 8 h'],['high','Plus de 8 h']]}
-];
-var O={
- 'Bilan performance':['99 $ · 90 min','Tu veux d\'abord connaître tes zones, tes forces et tes limites. Le bilan est crédité en entier si tu commences un coaching dans le mois.'],
- 'Plan objectif course':['199 $ · 12 semaines','Tu as une course en tête et tu aimes t\'organiser seul. Un plan sur mesure, avec un point de contrôle à mi-parcours.'],
- 'Coaching Essentiel':['129 $ / mois','Une vraie structure et un coach qui ajuste ton plan aux 2 semaines, sans le prix d\'un club.'],
- 'Coaching Performance':['189 $ / mois','Ton objectif demande un suivi serré : plan ajusté chaque semaine, analyse de tes données et appel mensuel.']
-};
-var body=document.getElementById('qz-body'),step=document.getElementById('qz-step'),A=[];
-function rec(){var g=A[0],s=A[1],t=A[2];
- if(g==='where')return 'Bilan performance';
- if(s==='solo')return 'Plan objectif course';
- if(s==='close')return 'Coaching Performance';
- if(g==='long'&&t==='high')return 'Coaching Performance';
- return 'Coaching Essentiel';}
-function render(){
- body.innerHTML='';
- if(A.length<Q.length){var k=A.length;step.textContent=(k+1)+' / 3';
-  var p=document.createElement('p');p.className='quiz-q';p.textContent=Q[k].q;body.appendChild(p);
-  var w=document.createElement('div');w.className='quiz-opts';
-  Q[k].o.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o[1];b.addEventListener('click',function(){A.push(o[0]);render();});w.appendChild(b);});
-  body.appendChild(w);return;}
- var r=rec();step.textContent='Ma recommandation';
- var d=document.createElement('div');d.className='quiz-res';
- d.innerHTML='<div><div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5C5446">Pour toi</div><h4></h4><p></p></div><div class="quiz-acts"><a class="btn btn-primary" href="#consultation">Choisir cette offre</a><button type="button" class="again">Recommencer</button></div>';
- d.querySelector('h4').textContent=r+' · '+O[r][0];d.querySelector('p').textContent=O[r][1];
- d.querySelector('a').addEventListener('click',function(){var s=document.getElementById('offre');if(s)s.value=r;});
- d.querySelector('.again').addEventListener('click',function(){A=[];render();});
- body.appendChild(d);
-}
-render();
+if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!fv.getAttribute('src')){fv.src=portrait()?'/media/finish-p.mp4':'/media/finish-l.mp4';}fv.play().catch(function(){});}else{fv.pause();}},{rootMargin:'300px'}).observe(fv);}
+
+/* apparition au défilement */
+var els=[].slice.call(document.querySelectorAll('[data-reveal]'));
+if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});els.forEach(function(e){io.observe(e);});}
+
+/* formulaire : au moins un sport, puis on garde nom et courriel pour préremplir Calendly */
+var form=document.querySelector('form.app'),chips=form.querySelector('.chips');
+form.addEventListener('submit',function(e){
+  if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();chips.classList.add('err');chips.scrollIntoView({block:'center'});return;}
+  try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.courriel.value);}catch(_){}
+});
+chips.addEventListener('change',function(){chips.classList.remove('err');});
 })();
 </script>
 </body>
