@@ -79,12 +79,9 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5
       <p class="t">Remplis ce formulaire, puis choisis ta plage horaire pour un appel découverte gratuit de 20 minutes. Aucun paiement avant notre appel.</p>
     </div>
   </div>
-  <form class="app" method="POST" action="https://formsubmit.co/brosseaunoah@gmail.com">
-      <input type="hidden" name="_subject" value="Nouvelle demande de coaching">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" id="next" value="https://noahbrosseau-coaching.netlify.app/merci/">
-      <p class="hidden"><label>Ne pas remplir : <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+  <form class="app" name="candidature" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="candidature">
+      <p class="hidden"><label>Ne pas remplir : <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="row">
         <label class="f"><span>Prénom <i>*</i></span><input type="text" name="prenom" autocomplete="given-name" required></label>
         <label class="f"><span>Nom <i>*</i></span><input type="text" name="nom" autocomplete="family-name" required></label>
@@ -128,14 +125,23 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5
 <script>
 (function(){
 var form=document.querySelector('form.app'),chips=form.querySelector('.chips');
-document.getElementById('next').value=location.origin+'/merci/';
+var W3F_KEY='';
 form.addEventListener('submit',function(e){
   if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();chips.classList.add('err');chips.scrollIntoView({block:'center'});return;}
   try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.email.value);}catch(_){}
   if(!window.fetch||!window.URLSearchParams)return;
   e.preventDefault();
-  var data={},fd=new FormData(form);
-  fd.forEach(function(v,k){if(k==='_next'||k==='_captcha')return;data[k]=data[k]?data[k]+', '+v:v;});
+  var fd=new FormData(form),pairs=[];fd.forEach(function(v,k){pairs.push([k,v]);});
+  var go=function(){location.href='/merci/';},left=W3F_KEY?2:1,done=false;
+  var fin=function(){left--;if(left<=0&&!done){done=true;go();}};
+  var btn=form.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Envoi…';}
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(pairs).toString(),keepalive:true}).catch(function(){}).then(fin);
+  if(W3F_KEY){var w=new FormData();w.append('access_key',W3F_KEY);w.append('subject','Nouvelle demande de coaching');w.append('from_name','Noah Brosseau Coaching');
+    var agg={};pairs.forEach(function(p){if(p[0]==='form-name'||p[0]==='bot-field')return;agg[p[0]]=agg[p[0]]?agg[p[0]]+', '+p[1]:p[1];});
+    Object.keys(agg).forEach(function(k){w.append(k,agg[k]);});
+    fetch('https://api.web3forms.com/submit',{method:'POST',body:w,keepalive:true}).catch(function(){}).then(fin);}
+  setTimeout(function(){if(!done){done=true;go();}},2500);
+});
   var go=function(){location.href='/merci/';},done=false;
   var btn=form.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Envoi…';}
   fetch('https://formsubmit.co/ajax/brosseaunoah@gmail.com',{method:'POST',body:new URLSearchParams(data),keepalive:true,mode:'cors',headers:{'Accept':'application/json'}})
