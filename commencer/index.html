@@ -132,15 +132,16 @@ form.addEventListener('submit',function(e){
   if(!window.fetch||!window.URLSearchParams)return;
   e.preventDefault();
   var fd=new FormData(form),pairs=[];fd.forEach(function(v,k){pairs.push([k,v]);});
-  var go=function(){location.href='/merci/';},left=W3F_KEY?2:1,done=false;
-  var fin=function(){left--;if(left<=0&&!done){done=true;go();}};
+  var go=function(){location.href='/merci/';},done=false;
+  var finish=function(){if(!done){done=true;go();}};
   var btn=form.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Envoi…';}
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(pairs).toString(),keepalive:true}).catch(function(){}).then(fin);
-  if(W3F_KEY){var w=new FormData();w.append('access_key',W3F_KEY);w.append('subject','Nouvelle demande de coaching');w.append('from_name','Noah Brosseau Coaching');
-    var agg={};pairs.forEach(function(p){if(p[0]==='form-name'||p[0]==='bot-field')return;agg[p[0]]=agg[p[0]]?agg[p[0]]+', '+p[1]:p[1];});
-    Object.keys(agg).forEach(function(k){w.append(k,agg[k]);});
-    fetch('https://api.web3forms.com/submit',{method:'POST',body:w,keepalive:true}).catch(function(){}).then(fin);}
-  setTimeout(function(){if(!done){done=true;go();}},2500);
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(pairs).toString(),keepalive:true}).catch(function(){});
+  if(!W3F_KEY){setTimeout(finish,600);return;}
+  var agg={access_key:W3F_KEY,subject:'Nouvelle demande de coaching',from_name:'Noah Brosseau Coaching'};
+  pairs.forEach(function(p){if(p[0]==='form-name'||p[0]==='bot-field')return;agg[p[0]]=agg[p[0]]?agg[p[0]]+', '+p[1]:p[1];});
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(agg)})
+    .then(function(r){return r.json();}).then(function(j){try{sessionStorage.setItem('nb_w3f',JSON.stringify(j));}catch(_){}}).catch(function(err){try{sessionStorage.setItem('nb_w3f','erreur: '+err);}catch(_){}}).then(finish);
+  setTimeout(finish,8000);
 });
 chips.addEventListener('change',function(){chips.classList.remove('err');});
 })();
