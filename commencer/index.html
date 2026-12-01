@@ -132,6 +132,15 @@ document.getElementById('next').value=location.origin+'/merci/';
 form.addEventListener('submit',function(e){
   if(!form.querySelector('input[name=sports]:checked')){e.preventDefault();chips.classList.add('err');chips.scrollIntoView({block:'center'});return;}
   try{sessionStorage.setItem('nb_name',(form.prenom.value+' '+form.nom.value).trim());sessionStorage.setItem('nb_email',form.email.value);}catch(_){}
+  if(!window.fetch||!window.URLSearchParams)return;
+  e.preventDefault();
+  var data={},fd=new FormData(form);
+  fd.forEach(function(v,k){if(k==='_next'||k==='_captcha')return;data[k]=data[k]?data[k]+', '+v:v;});
+  var go=function(){location.href='/merci/';},done=false;
+  var btn=form.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Envoi…';}
+  fetch('https://formsubmit.co/ajax/brosseaunoah@gmail.com',{method:'POST',body:new URLSearchParams(data),keepalive:true,mode:'cors',headers:{'Accept':'application/json'}})
+    .catch(function(){}).then(function(){if(!done){done=true;go();}});
+  setTimeout(function(){if(!done){done=true;go();}},1200);
 });
 chips.addEventListener('change',function(){chips.classList.remove('err');});
 })();
