@@ -142,12 +142,6 @@ form.addEventListener('submit',function(e){
     fetch('https://api.web3forms.com/submit',{method:'POST',body:w,keepalive:true}).catch(function(){}).then(fin);}
   setTimeout(function(){if(!done){done=true;go();}},2500);
 });
-  var go=function(){location.href='/merci/';},done=false;
-  var btn=form.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Envoi…';}
-  fetch('https://formsubmit.co/ajax/brosseaunoah@gmail.com',{method:'POST',body:new URLSearchParams(data),keepalive:true,mode:'cors',headers:{'Accept':'application/json'}})
-    .catch(function(){}).then(function(){if(!done){done=true;go();}});
-  setTimeout(function(){if(!done){done=true;go();}},1200);
-});
 chips.addEventListener('change',function(){chips.classList.remove('err');});
 })();
 </script>
